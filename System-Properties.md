@@ -16,12 +16,13 @@ default values, below which is a more detailed outline.
 | casciian.hideStatusBar       | false   | Hide the status bar                 |
 | casciian.textBlink           | on      | Allow blinking text                 |
 | casciian.translucence        | true    | Translucent windows                 |
+| casciian.shadowOpacity       | 60      | 0-100 percentage of shadow opacity, 0 means no shadow and 100 means fully black shadow even when translucence       is false. If you want to disable the shadows completely, set this value to 0.  |
 | casciian.TEditor.hideMouseWhenTyping | true | Hide mouse on keystroke in text editor windows |
 | casciian.TEditor.margin      | 0       | Right column margin to highlight    |
 | casciian.TEditor.autoWrap    | false   | Automatically wrap text to margin   |
-| casciian.TTerminal.closeOnExit | false | Close terminal window when shell exits    |
+| casciian.TTerminal.closeOnExit | false | Close the terminal window when the shell exits    |
 | casciian.TTerminal.hideMouseWhenTyping | true | Hide mouse on keystroke in terminal windows |
-| casciian.TTerminal.ptypipe   | auto    | Use 'ptypipe' for terminal shell    |
+| casciian.TTerminal.ptypipe   | auto    | Use 'ptypipe' for the terminal shell    |
 | casciian.TTerminal.setsid    | true    | Run 'setsid script' for terminal shell    |
 | casciian.TTerminal.shell     |    | Command to use for the terminal shell    |
 | casciian.TTerminal.cmdHack   | true    | For Windows, append Ctrl-J after Enter    |
