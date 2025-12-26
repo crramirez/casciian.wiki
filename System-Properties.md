@@ -14,7 +14,7 @@ default values, below which is a more detailed outline.
 | casciian.hideMouseWhenTyping | false   | Hide mouse on keystroke everywhere  |
 | casciian.hideMenuBar         | false   | Hide the pull-down menu             |
 | casciian.hideStatusBar       | false   | Hide the status bar                 |
-| casciian.textBlink           | on      | Allow blinking text                 |
+| casciian.textBlink           | true    | Allow blinking text                 |
 | casciian.translucence        | true    | Translucent windows                 |
 | casciian.shadowOpacity       | 60      | 0-100 percentage of shadow opacity, 0 means no shadow and 100 means fully black shadow even when translucence       is false. If you want to disable the shadows completely, set this value to 0.  |
 | casciian.TEditor.hideMouseWhenTyping | true | Hide mouse on keystroke in text editor windows |
