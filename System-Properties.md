@@ -10,11 +10,13 @@ default values, below which is a more detailed outline.
 | casciian.animations          | true    | Animations enabled                  |
 | casciian.blinkMillis         | 500     | Blinking interval                   |
 | casciian.blinkDimPercent     | 80      | Percent to dim when blinked         |
-| casciian.textMouse           | true    | Show text mouse pointer             |
+| casciian.disablePreTransform | false   | When set to true, blocks pre-transform cell effects (like gradients) |
+| casciian.disablePostTransform | false  | When set to true, blocks post-transform cell effects (like a mouse cursor glow) |
 | casciian.hideMouseWhenTyping | false   | Hide mouse on keystroke everywhere  |
 | casciian.hideMenuBar         | false   | Hide the pull-down menu             |
 | casciian.hideStatusBar       | false   | Hide the status bar                 |
 | casciian.textBlink           | true    | Allow blinking text                 |
+| casciian.textMouse           | true    | Show text mouse pointer             |
 | casciian.translucence        | true    | Translucent windows                 |
 | casciian.shadowOpacity       | 60      | 0-100 percentage of shadow opacity, 0 means no shadow and 100 means fully black shadow even when translucence       is false. If you want to disable the shadows completely, set this value to 0.  |
 | casciian.TEditor.hideMouseWhenTyping | true | Hide mouse on keystroke in text editor windows |
