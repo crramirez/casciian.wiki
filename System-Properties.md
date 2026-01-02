@@ -15,6 +15,8 @@ default values, below which is a more detailed outline.
 | casciian.hideMouseWhenTyping | false   | Hide mouse on keystroke everywhere  |
 | casciian.hideMenuBar         | false   | Hide the pull-down menu             |
 | casciian.hideStatusBar       | false   | Hide the status bar                 |
+| casciian.menuIcons           | false   | Show icons at the left of the label if it was defined. It is usually an emoticon |
+| casciian.menuIconsOffset     | 3       | Spaces to move the label to the right to accommodate the icons |
 | casciian.textBlink           | true    | Allow blinking text                 |
 | casciian.textMouse           | true    | Show text mouse pointer             |
 | casciian.translucence        | true    | Translucent windows                 |
@@ -22,7 +24,7 @@ default values, below which is a more detailed outline.
 | casciian.useTerminalPalette  | false   | When set to true casciian will use the terminal's native palette instead of CGA colors |
 | casciian.TEditor.hideMouseWhenTyping | true | Hide mouse on keystroke in text editor windows |
 | casciian.TEditor.margin      | 0       | Right column margin to highlight    |
-| casciian.TEditor.autoWrap    | false   | Automatically wrap text to margin   |
+| casciian.TEditor.autoWrap    | false   | Automatically wrap text to the margin   |
 | casciian.TTerminal.closeOnExit | false | Close the terminal window when the shell exits    |
 | casciian.TTerminal.hideMouseWhenTyping | true | Hide mouse on keystroke in terminal windows |
 | casciian.TTerminal.ptypipe   | auto    | Use 'ptypipe' for the terminal shell    |
