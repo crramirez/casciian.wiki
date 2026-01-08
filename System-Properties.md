@@ -10,18 +10,24 @@ default values, below which is a more detailed outline.
 | casciian.animations          | true    | Animations enabled                  |
 | casciian.blinkMillis         | 500     | Blinking interval                   |
 | casciian.blinkDimPercent     | 80      | Percent to dim when blinked         |
-| casciian.textMouse           | true    | Show text mouse pointer             |
+| casciian.disablePreTransform | false   | When set to true, blocks pre-transform cell effects (like gradients) |
+| casciian.disablePostTransform | false  | When set to true, blocks post-transform cell effects (like a mouse cursor glow) |
 | casciian.hideMouseWhenTyping | false   | Hide mouse on keystroke everywhere  |
 | casciian.hideMenuBar         | false   | Hide the pull-down menu             |
 | casciian.hideStatusBar       | false   | Hide the status bar                 |
-| casciian.textBlink           | on      | Allow blinking text                 |
+| casciian.menuIcons           | false   | Show icons at the left of the label if it was defined. It is usually an emoticon |
+| casciian.menuIconsOffset     | 3       | Spaces to move the label to the right to accommodate the icons |
+| casciian.textBlink           | true    | Allow blinking text                 |
+| casciian.textMouse           | true    | Show text mouse pointer             |
 | casciian.translucence        | true    | Translucent windows                 |
+| casciian.shadowOpacity       | 60      | 0-100 percentage of shadow opacity, 0 means no shadow, and 100 means fully black shadow even when translucence       is false. If you want to disable the shadows completely, set this value to 0.  |
+| casciian.useTerminalPalette  | false   | When set to true casciian will use the terminal's native palette instead of CGA colors |
 | casciian.TEditor.hideMouseWhenTyping | true | Hide mouse on keystroke in text editor windows |
 | casciian.TEditor.margin      | 0       | Right column margin to highlight    |
-| casciian.TEditor.autoWrap    | false   | Automatically wrap text to margin   |
-| casciian.TTerminal.closeOnExit | false | Close terminal window when shell exits    |
+| casciian.TEditor.autoWrap    | false   | Automatically wrap text to the margin   |
+| casciian.TTerminal.closeOnExit | false | Close the terminal window when the shell exits    |
 | casciian.TTerminal.hideMouseWhenTyping | true | Hide mouse on keystroke in terminal windows |
-| casciian.TTerminal.ptypipe   | auto    | Use 'ptypipe' for terminal shell    |
+| casciian.TTerminal.ptypipe   | auto    | Use 'ptypipe' for the terminal shell    |
 | casciian.TTerminal.setsid    | true    | Run 'setsid script' for terminal shell    |
 | casciian.TTerminal.shell     |    | Command to use for the terminal shell    |
 | casciian.TTerminal.cmdHack   | true    | For Windows, append Ctrl-J after Enter    |

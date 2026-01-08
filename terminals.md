@@ -18,12 +18,14 @@ tested against Casciian:
 
 | Terminal       | Environment        | Mouse Click | Mouse Cursor |
 | -------------- | ------------------ | ----------- | ------------ |
-| xterm          | X11                | yes         | yes          |
+| xterm          | X11                | yes         | yes (4)      |
 | alacritty      | X11                | yes         | yes          |
 | contour        | X11                | yes         | yes          |
 | foot           | Wayland            | yes         | yes          |
 | ghostty        | X11                | yes         | yes          |
-| gnome-terminal | X11                | yes         | yes          |
+| gnome-terminal | Wayland            | yes         | yes          |
+| terminator     | X11 / Wayland      | yes         | yes          |
+| tilix          | X11                | yes         | yes          |
 | iTerm2         | Mac                | yes         | yes          |
 | kitty          | X11                | yes         | yes          |
 | konsole        | X11                | yes         | yes          |
@@ -57,12 +59,13 @@ tested against Casciian:
 2 - Latest in repository.
 
 3 - Requires TERM=xterm-1003 before starting.
-
 When running on the raw Linux console,
 [LCXterm](https://gitlab.com/AutumnMeowMeow/lcxterm) or
 [Qodem](http://qodem.sourceforge.net) are required if one wishes to
 use the mouse.  [GPM](https://github.com/telmich/gpm) is also
 required.
+
+4 - Also supports changing the mouse cursor shape
 
 Terminal Widgets
 ----------------
