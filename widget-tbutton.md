@@ -40,4 +40,4 @@ TButton button = addButton("&MessageBoxes", column, row,
 API
 ---
 
-[TButton API](/TButton.html)
+[TButton API](/javadoc/casciian/casciian/TButton.html)
