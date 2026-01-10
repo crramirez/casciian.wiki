@@ -23,9 +23,9 @@ Demo1 is the primary demonstration of Casciian's capabilities and serves as the 
 
 **Usage:**
 ```bash
-java -jar casciian.jar
+java -jar casciian-full.jar
 # or with default settings (no enhanced visuals):
-java -jar casciian.jar --defaults
+java -jar casciian-full.jar --defaults
 ```
 
 Demo2 - Telnet Server
@@ -41,7 +41,7 @@ Demo2 demonstrates Casciian's network capabilities by serving the UI over TCP.
 
 **Usage:**
 ```bash
-java -cp casciian.jar demo.Demo2 [port]
+java -cp casciian-full.jar demo.Demo2 [port]
 # Connect with: telnet localhost [port]
 ```
 
@@ -98,6 +98,6 @@ Demo8 demonstrates advanced multi-user capabilities.
 
 **Usage:**
 ```bash
-java -cp casciian.jar demo.Demo8 [port]
+java -cp casciian-full.jar demo.Demo8 [port]
 # Multiple users can connect simultaneously via telnet
 ```
