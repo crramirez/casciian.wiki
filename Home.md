@@ -16,7 +16,7 @@ Getting Started
 **Maven:**
 ```xml
 <dependency>
-    <groupId>com.gitlab.AutumnMeowMeow</groupId>
+    <groupId>io.github.crramirez</groupId>
     <artifactId>casciian</artifactId>
     <version><!-- latest version --></version>
 </dependency>
@@ -24,7 +24,7 @@ Getting Started
 
 **Gradle:**
 ```gradle
-implementation 'com.gitlab.AutumnMeowMeow:casciian:<version>'
+implementation 'io.github.crramirez:casciian:1.1'
 ```
 
 **Direct JAR:**
@@ -35,7 +35,7 @@ Download the latest release from the project repository and add it to your class
 See the [Hello World](hello-world) example for a minimal working application, or run the demo to see all features:
 
 ```bash
-java -jar casciian.jar
+java -jar casciian-full.jar
 ```
 
 
