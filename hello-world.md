@@ -35,7 +35,7 @@ The tools menu (with the hamburger icon on left) has items for repainting the de
 
 ![hello_world_2](uploads/7e9a3256a3d12e7fe2d2dfa6ff09a1c9/hello_world_2.png)
 
-The file menu has options for spawning a terminal window and exiting.  It is important to have some means of exiting your application, especially for the Xterm backend.  (The Swing backend will automatically exit if you close the frame.)
+The file menu has options for spawning a terminal window and exiting.  It is important to have some means of exiting your application, especially for the Xterm backend.
 
 You can use File-->OS Shell to spawn a terminal.  The terminal itself is a good one: it can pass vttest, handles keyboard and mouse, and can even run Casciian inside.  Here is shot of the vttest SGR colors screen:
 
@@ -69,15 +69,6 @@ public class HelloWorld {
 }
 ```
 
-Backend Types
--------------
-
-Casciian supports multiple backend types for different environments:
-
-* **BackendType.XTERM** - For terminal emulators (xterm, gnome-terminal, iTerm2, etc.). Recommended for command-line usage.
-* **BackendType.SWING** - Uses Java Swing for a graphical window. Ideal for GUI environments or development/debugging.
-* **BackendType.ECMA48** - Generic ECMA-48/ANSI terminal support (similar to XTERM).
-
 Troubleshooting
 ---------------
 
@@ -109,8 +100,6 @@ If the interface looks garbled or characters don't display properly:
 
 * Always include File menu with Exit option (`addFileMenu()`) or implement your own exit mechanism.
 * Press **Alt-X** to trigger the exit confirmation dialog.
-* The Swing backend automatically exits when you close the window.
-* For XTERM backend, you may need to use Ctrl-C as a last resort if the application hangs.
 
 ### Windows-specific issues
 

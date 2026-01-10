@@ -12,9 +12,6 @@ then Casciian will use that.
 
 Casciian's secondary goals have been:
 
-* To provide feature parity between its ECMA48 and Swing backends, so
-  that applications can seamlessly be used in either environment.
-
 * To be able to run Casciian-inside-Casciian smoothly.
 
 This document outlines the places where Casciian goes outside xterm's

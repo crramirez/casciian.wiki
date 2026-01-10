@@ -3,8 +3,8 @@ Casciian - Java Text User Interface Library
 
 Casciian is a text-based windowing system loosely reminiscent of
 Borland's [Turbo Vision](http://en.wikipedia.org/wiki/Turbo_Vision)
-system.  Casciian works on both command-line [Xterm-like
-terminals](terminals) and on X11/Mac/Windows GUI systems using Swing.
+system.  Casciian works on command-line [Xterm-like
+terminals](terminals).
 
 
 
