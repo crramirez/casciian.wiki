@@ -19,15 +19,6 @@ defined sequences in order to achieve its secondary goals.
 
 
 
-Images
-------
-
-xterm provides sixel for bitmap images, but does not provide a
-non-palettized 24-bit image format.  Casciian can use both iTerm2 and
-Jexer image protocols to transmit basic 24-bit bitmap images.
-
-
-
 Nested Text Mouse Pointer
 -------------------------
 
