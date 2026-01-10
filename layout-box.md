@@ -19,7 +19,7 @@ Examples
 The relevant code for the screenshot above is this:
 
 ```Java
-TWindow window = new TWindow(app, "BoxLayoutManager Demo"), 60, 22);
+TWindow window = new TWindow(app, "BoxLayoutManager Demo", 60, 22);
 window.setLayoutManager(new BoxLayoutManager(window.getWidth() - 2,
         window.getHeight() - 2, false));
 

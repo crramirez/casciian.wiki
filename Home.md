@@ -8,6 +8,38 @@ terminals](terminals) and on X11/Mac/Windows GUI systems using Swing.
 
 
 
+Getting Started
+---------------
+
+### Installation
+
+**Maven:**
+```xml
+<dependency>
+    <groupId>com.gitlab.AutumnMeowMeow</groupId>
+    <artifactId>casciian</artifactId>
+    <version><!-- latest version --></version>
+</dependency>
+```
+
+**Gradle:**
+```gradle
+implementation 'com.gitlab.AutumnMeowMeow:casciian:<version>'
+```
+
+**Direct JAR:**
+Download the latest release from the project repository and add it to your classpath.
+
+### Quick Start
+
+See the [Hello World](hello-world) example for a minimal working application, or run the demo to see all features:
+
+```bash
+java -jar casciian.jar
+```
+
+
+
 Documentation
 -------------
 
