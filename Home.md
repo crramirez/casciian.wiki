@@ -24,7 +24,7 @@ Getting Started
 
 **Gradle:**
 ```gradle
-implementation 'io.github.crramirez:casciian:1.1'
+implementation 'io.github.crramirez:casciian:<!-- latest version -->'
 ```
 
 **Direct JAR:**
