@@ -21,6 +21,7 @@ default values, below which is a more detailed outline.
 | casciian.textMouse           | true    | Show text mouse pointer             |
 | casciian.translucence        | true    | Translucent windows                 |
 | casciian.shadowOpacity       | 60      | 0-100 percentage of shadow opacity, 0 means no shadow, and 100 means fully black shadow even when translucence       is false. If you want to disable the shadows completely, set this value to 0.  |
+| casciian.useJline            | false   | On non-Windows platforms, when this property is true, use the JLine library for raw/cooked mode instead of relying on stty commands. |
 | casciian.useTerminalPalette  | false   | When set to true casciian will use the terminal's native palette instead of CGA colors |
 | casciian.TEditor.hideMouseWhenTyping | true | Hide mouse on keystroke in text editor windows |
 | casciian.TEditor.margin      | 0       | Right column margin to highlight    |
