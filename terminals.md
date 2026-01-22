@@ -79,7 +79,7 @@ resulting in it becoming unresponsive to user input.
 
 11 - Terminal has sixel support, but shows artifacts.
 
-[Mor info](https://www.arewesixelyet.com/)
+[More info](https://www.arewesixelyet.com/)
 
 Terminal Widgets
 ----------------
