@@ -24,7 +24,7 @@ tested against Casciian:
 | wezterm             | X11, Windows, Mac  | yes         | yes          | yes     |
 | foot                | Wayland            | yes         | yes          | yes     |
 | contour             | X11                | yes         | yes          | yes     |
-| mintty              | Windows            | yes         | yes          | yes     |
+| mintty              | Windows            | yes         | yes          | no      |
 | mlterm              | X11                | yes         | yes          | yes     |
 | RLogin              | Windows            | yes         | yes          | yes     |
 | st-sx               | X11                | yes         | yes          | yes     |
