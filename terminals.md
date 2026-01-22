@@ -18,7 +18,7 @@ tested against Casciian:
 
 | Terminal            | Environment        | Mouse Click | Mouse Cursor | Images  |
 |---------------------|--------------------|-------------|--------------|---------|
-| xterm               | X11                | yes         | yes          | yes     |
+| xterm               | X11                | yes         | yes          | yes(7)  |
 | jexer               | CLI, X11, Windows  | yes         | yes          | yes     |
 | casciian            | CLI                | yes         | yes          | yes(11) |
 | wezterm             | X11, Windows, Mac  | yes         | yes          | yes     |
@@ -69,6 +69,8 @@ tested against Casciian:
 5 - Sixel images can crash terminal.
 
 6 - Windows Terminal 1.22 Preview, released on August 27, 2024.
+
+7 - Run xterm with: `xterm -xrm "XTerm*decTerminalID: vt340" -xrm "XTerm*allowWindowOps: true"`
 
 8 - Using jerch's xterm-addon-image.
 
