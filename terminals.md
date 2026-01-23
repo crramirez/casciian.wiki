@@ -18,13 +18,13 @@ tested against Casciian:
 
 | Terminal            | Environment        | Mouse Click | Mouse Cursor | Images  |
 |---------------------|--------------------|-------------|--------------|---------|
-| xterm               | X11                | yes         | yes          | yes     |
+| xterm               | X11                | yes         | yes          | yes(7)  |
 | jexer               | CLI, X11, Windows  | yes         | yes          | yes     |
 | casciian            | CLI                | yes         | yes          | yes(11) |
 | wezterm             | X11, Windows, Mac  | yes         | yes          | yes     |
 | foot                | Wayland            | yes         | yes          | yes     |
 | contour             | X11                | yes         | yes          | yes     |
-| mintty              | Windows            | yes         | yes          | yes     |
+| mintty              | Windows            | yes         | yes          | no      |
 | mlterm              | X11                | yes         | yes          | yes     |
 | RLogin              | Windows            | yes         | yes          | yes     |
 | st-sx               | X11                | yes         | yes          | yes     |
@@ -70,12 +70,16 @@ tested against Casciian:
 
 6 - Windows Terminal 1.22 Preview, released on August 27, 2024.
 
+7 - Run xterm with: `xterm -xrm "XTerm*decTerminalID: vt340" -xrm "XTerm*allowWindowOps: true"`
+
 8 - Using jerch's xterm-addon-image.
 
 10 - zellij supports sixel, but Casciian's output can overwhelm it,
 resulting in it becoming unresponsive to user input.
 
 11 - Terminal has sixel support, but shows artifacts.
+
+[More info](https://www.arewesixelyet.com/)
 
 Terminal Widgets
 ----------------
