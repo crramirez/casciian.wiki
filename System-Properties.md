@@ -1,6 +1,3 @@
-System Properties
-=================
-
 This document outlines the system properties that can be set to customize Casciian.
 
 ## Table of Contents
