@@ -101,15 +101,15 @@ If the interface looks garbled or characters don't display properly:
 * Always include File menu with Exit option (`addFileMenu()`) or implement your own exit mechanism.
 * Press **Alt-X** to trigger the exit confirmation dialog.
 
-### Windows-specific issues
+### Windows users
 
-On Windows, use one of these terminals for best results:
-* Windows Terminal (recommended)
+Casciian has full native Windows support as of version 1.2. Recommended terminals include:
+* Windows Terminal (recommended - full feature support)
+* Windows Console (native support with mouse and colors)
 * mintty (included with Git Bash, Cygwin, MSYS2)
+* wezterm
 * PuTTY
 * RLogin
-
-The standard Command Prompt (cmd.exe) has limited support for ANSI escape sequences.
 
 Next Steps
 ----------
