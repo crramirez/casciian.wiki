@@ -1,79 +1,185 @@
 System Properties
 =================
 
-This document outlines the system properties that can be set to
-customize Casciian.  The table below summarizes the properties and
-default values, below which is a more detailed outline.
+This document outlines the system properties that can be set to customize Casciian.
 
-| Property                                     | Default                       | Description                                                                                                                                                                                        |
-|----------------------------------------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| casciian.ECMA48.color0                       | #000000                       | ECMA48: color for black                                                                                                                                                                            |
-| casciian.ECMA48.color1                       | #a80000                       | ECMA48: color for red                                                                                                                                                                              |
-| casciian.ECMA48.color10                      | #54fc54                       | ECMA48: color for green + bold                                                                                                                                                                     |
-| casciian.ECMA48.color11                      | #fcfc54                       | ECMA48: color for yellow + bold                                                                                                                                                                    |
-| casciian.ECMA48.color12                      | #5454fc                       | ECMA48: color for blue + bold                                                                                                                                                                      |
-| casciian.ECMA48.color13                      | #fc54fc                       | ECMA48: color for magenta + bold                                                                                                                                                                   |
-| casciian.ECMA48.color14                      | #54fcfc                       | ECMA48: color for cyan + bold                                                                                                                                                                      |
-| casciian.ECMA48.color15                      | #fcfcfc                       | ECMA48: color for white + bold                                                                                                                                                                     |
-| casciian.ECMA48.color2                       | #00a800                       | ECMA48: color for green                                                                                                                                                                            |
-| casciian.ECMA48.color3                       | #a85400                       | ECMA48: color for yellow                                                                                                                                                                           |
-| casciian.ECMA48.color4                       | #0000a8                       | ECMA48: color for blue                                                                                                                                                                             |
-| casciian.ECMA48.color5                       | #a800a8                       | ECMA48: color for magenta                                                                                                                                                                          |
-| casciian.ECMA48.color6                       | #00a8a8                       | ECMA48: color for cyan                                                                                                                                                                             |
-| casciian.ECMA48.color7                       | #a8a8a8                       | ECMA48: color for white                                                                                                                                                                            |
-| casciian.ECMA48.color8                       | #545454                       | ECMA48: color for black + bold                                                                                                                                                                     |
-| casciian.ECMA48.color9                       | #fc5454                       | ECMA48: color for red + bold                                                                                                                                                                       |
-| casciian.ECMA48.modifyOtherKeys              | false                         | ECMA48: detect other modifiers                                                                                                                                                                     |
-| casciian.ECMA48.rgbColor                     | false                         | ECMA48: emit 24-bit RGB for system colors                                                                                                                                                          |
-| casciian.ECMA48.textBlink                    | auto                          | ECMA48: Allow/simulate blinking text                                                                                                                                                               |
-| casciian.TButton.style                       | square                        | Button style                                                                                                                                                                                       |
-| casciian.TEditColorTheme.borderStyle         | double                        | Color theme window border style                                                                                                                                                                    |
-| casciian.TEditColorTheme.options.borderStyle | single                        | Interior boxes border style                                                                                                                                                                        |
-| casciian.TEditor.autoWrap                    | false                         | Automatically wrap text to the margin                                                                                                                                                              |
-| casciian.TEditor.hideMouseWhenTyping         | true                          | Hide mouse on keystroke in text editor windows                                                                                                                                                     |
-| casciian.TEditor.margin                      | 0                             | Right column margin to highlight                                                                                                                                                                   |
-| casciian.TMenu.borderStyle                   | single                        | Menu border style                                                                                                                                                                                  |
-| casciian.TMenu.opacity                       | 85                            | Menu window opacity (10 - 100)                                                                                                                                                                     |
-| casciian.TPanel.borderStyle                  | none                          | TPanel border style                                                                                                                                                                                |
-| casciian.TRadioGroup.borderStyle             | singleVdoubleH                | Radio group border style                                                                                                                                                                           |
-| casciian.TTerminal.TERM                      | xterm-direct                  | TERM to use for the terminal shell                                                                                                                                                                 |
-| casciian.TTerminal.closeOnExit               | false                         | Close the terminal window when the shell exits                                                                                                                                                     |
-| casciian.TTerminal.cmdHack                   | true                          | For Windows, append Ctrl-J after Enter                                                                                                                                                             |
-| casciian.TTerminal.hideMouseWhenTyping       | true                          | Hide mouse on keystroke in terminal windows                                                                                                                                                        |
-| casciian.TTerminal.opacity                   | 85                            | Terminal window opacity (10 - 100)                                                                                                                                                                 |
-| casciian.TTerminal.ptypipe                   | auto                          | Use 'ptypipe' for the terminal shell                                                                                                                                                               |
-| casciian.TTerminal.scrollbackMax             | 2000                          | Number of lines in scrollback buffer                                                                                                                                                               |
-| casciian.TTerminal.setsid                    | true                          | Run 'setsid script' for terminal shell                                                                                                                                                             |
-| casciian.TTerminal.shell                     |                               | Command to use for the terminal shell                                                                                                                                                              |
-| casciian.TWindow.borderStyleForeground       | double                        | Window border style                                                                                                                                                                                |
-| casciian.TWindow.borderStyleInactive         | single                        | Window border style                                                                                                                                                                                |
-| casciian.TWindow.borderStyleModal            | double                        | Window border style                                                                                                                                                                                |
-| casciian.TWindow.borderStyleMoving           | single                        | Window border style                                                                                                                                                                                |
-| casciian.TWindow.opacity                     | 75                            | Default window opacity (10 - 100)                                                                                                                                                                  |
-| casciian.animations                          | true                          | Animations enabled                                                                                                                                                                                 |
-| casciian.blinkDimPercent                     | 80                            | Percent to dim when blinked                                                                                                                                                                        |
-| casciian.blinkMillis                         | 500                           | Blinking interval                                                                                                                                                                                  |
-| casciian.cjkFont.filename                    | NotoSansMonoCJKtc-Regular.otf | Font for CJK characters                                                                                                                                                                            |
-| casciian.disablePostTransform                | false                         | When set to true, blocks post-transform cell effects (like a mouse cursor glow)                                                                                                                    |
-| casciian.disablePreTransform                 | false                         | When set to true, blocks pre-transform cell effects (like gradients)                                                                                                                               |
-| casciian.effect.windowClose                  | none                          | Animation for closing windows                                                                                                                                                                      |
-| casciian.effect.windowOpen                   | none                          | Animation for opening new windows                                                                                                                                                                  |
-| casciian.emojiFont.filename                  | OpenSansEmoji.ttf             | Font for emojis                                                                                                                                                                                    |
-| casciian.fallbackFont.filename               |                               | Font to use when no other available font has a codepoint                                                                                                                                           |
-| casciian.hideMenuBar                         | false                         | Hide the pull-down menu                                                                                                                                                                            |
-| casciian.hideMouseWhenTyping                 | false                         | Hide mouse on keystroke everywhere                                                                                                                                                                 |
-| casciian.hideStatusBar                       | false                         | Hide the status bar                                                                                                                                                                                |
-| casciian.menuIcons                           | false                         | Show icons at the left of the label if it was defined. It is usually an emoticon                                                                                                                   |
-| casciian.menuIconsOffset                     | 3                             | Spaces to move the label to the right to accommodate the icons                                                                                                                                     |
-| casciian.shadowOpacity                       | 60                            | 0-100 percentage of shadow opacity, 0 means no shadow, and 100 means fully black shadow even when translucence       is false. If you want to disable the shadows completely, set this value to 0. |
-| casciian.textBlink                           | true                          | Allow blinking text                                                                                                                                                                                |
-| casciian.textMouse                           | true                          | Show text mouse pointer                                                                                                                                                                            |
-| casciian.translucence                        | true                          | Translucent windows                                                                                                                                                                                |
-| casciian.useJline                            | false                         | On non-Windows platforms, when this property is true, use the JLine library for raw/cooked mode instead of relying on stty commands.                                                               |
-| casciian.useTerminalPalette                  | false                         | When set to true casciian will use the terminal's native palette instead of CGA colors                                                                                                             |
+## Table of Contents
 
-casciian.animations
--------------------
+1. [Global Application Settings](#global-application-settings)
+2. [Visual Effects and Rendering](#visual-effects-and-rendering)
+3. [ECMA48 Terminal Backend](#ecma48-terminal-backend)
+4. [Terminal Window (TTerminal)](#terminal-window-tterminal)
+5. [Text Editor (TEditor)](#text-editor-teditor)
+6. [Window Styles (TWindow)](#window-styles-twindow)
+7. [Widget Styles](#widget-styles)
+
+---
+
+## Global Application Settings
+
+| Property                                                     | Default | Description                                                                                      |
+|--------------------------------------------------------------|---------|--------------------------------------------------------------------------------------------------|
+| [casciian.hideMenuBar](#casciianhidemenubar)                 | false   | Hide the pull-down menu                                                                          |
+| [casciian.hideStatusBar](#casciianhidestatusbar)             | false   | Hide the status bar                                                                              |
+| [casciian.hideMouseWhenTyping](#casciianhidemousewhentyping) | false   | Hide mouse on keystroke everywhere                                                               |
+| [casciian.textMouse](#casciiantextmouse)                     | true    | Show text mouse pointer                                                                          |
+| [casciian.menuIcons](#casciianmenuicons)                     | false   | Show icons at the left of the label if it was defined. It is usually an emoticon                 |
+| [casciian.menuIconsOffset](#casciianmenuiconsoffset)         | 3       | Spaces to move the label to the right to accommodate the icons                                   |
+| [casciian.useJline](#casciianusejline)                       | false   | Use the JLine library for raw/cooked mode instead of relying on stty commands (non-Windows only) |
+| [casciian.useTerminalPalette](#casciianuseterminalpalette)   | false   | Use the terminal's native palette instead of CGA colors                                          |
+
+## Visual Effects and Rendering
+
+| Property                                                       | Default | Description                                                                                        |
+|----------------------------------------------------------------|---------|----------------------------------------------------------------------------------------------------|
+| [casciian.animations](#casciiananimations)                     | true    | Enable high-speed animations in widgets and window open/close effects                              |
+| [casciian.translucence](#casciiantranslucence)                 | true    | Alpha-blend windows during drawing to achieve glass-like translucence effect (requires 24-bit RGB) |
+| [casciian.shadowOpacity](#casciianshadowopacity)               | 60      | Shadow opacity percentage (0-100); 0 = no shadow, 100 = fully black shadow                         |
+| [casciian.textBlink](#casciiantextblink)                       | true    | Allow blinking text                                                                                |
+| [casciian.blinkMillis](#casciianblinkmillis)                   | 500     | Blinking interval in milliseconds                                                                  |
+| [casciian.blinkDimPercent](#casciianblinkdimpercent)           | 80      | Percent to dim when blinking text is invisible (0 = no blink, 100 = invisible)                     |
+| [casciian.disablePreTransform](#casciiandisablepretransform)   | false   | Block pre-transform cell effects (like gradients)                                                  |
+| [casciian.disablePostTransform](#casciiandisableposttransform) | false   | Block post-transform cell effects (like mouse cursor glow)                                         |
+| [casciian.effect.windowOpen](#casciianeffectwindowopen)        | none    | Animation for opening new windows                                                                  |
+| [casciian.effect.windowClose](#casciianeffectwindowclose)      | none    | Animation for closing windows                                                                      |
+
+## ECMA48 Terminal Backend
+
+### Color Palette
+
+| Property                                                                       | Default | Description                      |
+|--------------------------------------------------------------------------------|---------|----------------------------------|
+| [casciian.ECMA48.color1](#color-palette-casciianecma48color0-through-color15)  | #a80000 | ECMA48: color for red            |
+| [casciian.ECMA48.color2](#color-palette-casciianecma48color0-through-color15)  | #00a800 | ECMA48: color for green          |
+| [casciian.ECMA48.color3](#color-palette-casciianecma48color0-through-color15)  | #a85400 | ECMA48: color for yellow         |
+| [casciian.ECMA48.color4](#color-palette-casciianecma48color0-through-color15)  | #0000a8 | ECMA48: color for blue           |
+| [casciian.ECMA48.color5](#color-palette-casciianecma48color0-through-color15)  | #a800a8 | ECMA48: color for magenta        |
+| [casciian.ECMA48.color6](#color-palette-casciianecma48color0-through-color15)  | #00a8a8 | ECMA48: color for cyan           |
+| [casciian.ECMA48.color7](#color-palette-casciianecma48color0-through-color15)  | #a8a8a8 | ECMA48: color for white          |
+| [casciian.ECMA48.color8](#color-palette-casciianecma48color0-through-color15)  | #545454 | ECMA48: color for black + bold   |
+| [casciian.ECMA48.color9](#color-palette-casciianecma48color0-through-color15)  | #fc5454 | ECMA48: color for red + bold     |
+| [casciian.ECMA48.color10](#color-palette-casciianecma48color0-through-color15) | #54fc54 | ECMA48: color for green + bold   |
+| [casciian.ECMA48.color11](#color-palette-casciianecma48color0-through-color15) | #fcfc54 | ECMA48: color for yellow + bold  |
+| [casciian.ECMA48.color12](#color-palette-casciianecma48color0-through-color15) | #5454fc | ECMA48: color for blue + bold    |
+| [casciian.ECMA48.color13](#color-palette-casciianecma48color0-through-color15) | #fc54fc | ECMA48: color for magenta + bold |
+| [casciian.ECMA48.color14](#color-palette-casciianecma48color0-through-color15) | #54fcfc | ECMA48: color for cyan + bold    |
+| [casciian.ECMA48.color15](#color-palette-casciianecma48color0-through-color15) | #fcfcfc | ECMA48: color for white + bold   |
+
+### ECMA48 Settings
+
+| Property                                                          | Default | Description                                                  |
+|-------------------------------------------------------------------|---------|--------------------------------------------------------------|
+| [casciian.ECMA48.modifyOtherKeys](#casciianecma48modifyotherkeys) | false   | Enable detection of Ctrl-Enter, Ctrl-Tab, Ctrl-Shift-A, etc. |
+| [casciian.ECMA48.rgbColor](#casciianecma48rgbcolor)               | false   | Emit 24-bit RGB for system colors                            |
+| [casciian.ECMA48.textBlink](#casciianecma48textblink)             | auto    | Control blinking text behavior (off/soft/hard/auto)          |
+
+## Terminal Window (TTerminal)
+
+| Property                                                                        | Default      | Description                                                    |
+|---------------------------------------------------------------------------------|--------------|----------------------------------------------------------------|
+| [casciian.TTerminal.shell](#casciiantterminalshell)                             |              | Command to use for the terminal shell                          |
+| [casciian.TTerminal.TERM](#casciiantterminalterm)                               | xterm-direct | TERM environment variable value                                |
+| [casciian.TTerminal.closeOnExit](#casciiantterminalcloseonexit)                 | false        | Close the terminal window when the shell exits                 |
+| [casciian.TTerminal.hideMouseWhenTyping](#casciiantterminalhidemousewhentyping) | true         | Hide mouse on keystroke in terminal windows                    |
+| [casciian.TTerminal.opacity](#casciiantterminalopacity)                         | 95           | Terminal window opacity (10 - 100)                             |
+| [casciian.TTerminal.scrollbackMax](#casciiantterminalscrollbackmax)             | 2000         | Number of lines in scrollback buffer (0 = unlimited)           |
+| [casciian.TTerminal.cmdHack](#casciiantterminalcmdhack)                         | true         | For Windows, append Ctrl-J after Enter                         |
+| [casciian.TTerminal.ptypipe](#casciiantterminalptypipe)                         | auto         | Use 'ptypipe' for the terminal shell to enable window resizing |
+| [casciian.TTerminal.setsid](#casciiantterminalsetsid)                           | true         | Run 'setsid script' for terminal shell (non-Windows/Mac)       |
+
+## Text Editor (TEditor)
+
+| Property                                                                    | Default | Description                                    |
+|-----------------------------------------------------------------------------|---------|------------------------------------------------|
+| [casciian.TEditor.autoWrap](#casciianteditorautowrap)                       | false   | Automatically wrap text to the margin          |
+| [casciian.TEditor.hideMouseWhenTyping](#casciianteditorhidemousewhentyping) | true    | Hide mouse on keystroke in text editor windows |
+| [casciian.TEditor.margin](#casciianteditormargin)                           | 0       | Right column margin to highlight               |
+
+## Window Styles (TWindow)
+
+| Property                                                                        | Default | Description                          |
+|---------------------------------------------------------------------------------|---------|--------------------------------------|
+| [casciian.TWindow.borderStyleForeground](#casciiantwindowborderstyleforeground) | double  | Window border style when foreground  |
+| [casciian.TWindow.borderStyleInactive](#casciiantwindowborderstyleinactive)     | single  | Window border style when inactive    |
+| [casciian.TWindow.borderStyleModal](#casciiantwindowborderstylemodal)           | double  | Window border style when modal       |
+| [casciian.TWindow.borderStyleMoving](#casciiantwindowborderstylemoving)         | single  | Window border style when being moved |
+| [casciian.TWindow.opacity](#casciiantwindowopacity)                             | 95      | Default window opacity (10 - 100)    |
+
+## Widget Styles
+
+| Property                                                                                   | Default        | Description                     |
+|--------------------------------------------------------------------------------------------|----------------|---------------------------------|
+| [casciian.TButton.style](#casciiantbuttonstyle)                                            | square         | Button style                    |
+| [casciian.TMenu.borderStyle](#casciiantmenuborderstyle)                                    | single         | Menu border style               |
+| [casciian.TMenu.opacity](#casciiantmenuopacity)                                            | 95             | Menu window opacity (10 - 100)  |
+| [casciian.TPanel.borderStyle](#casciiantpanelborderstyle)                                  | none           | TPanel border style             |
+| [casciian.TRadioGroup.borderStyle](#casciiantradiogroupborderstyle)                        | singleVdoubleH | Radio group border style        |
+| [casciian.TEditColorTheme.borderStyle](#casciianteditcolorthemeborderstyle)                | double         | Color theme window border style |
+| [casciian.TEditColorTheme.options.borderStyle](#casciianteditcolorthemeoptionsborderstyle) | single         | Interior boxes border style     |
+
+---
+
+# Detailed Property Descriptions
+
+## Global Application Settings
+
+### casciian.hideMenuBar
+
+Used by casciian.TApplication.  If true, do not display the pull-down
+menu on the top row.  Menu keyboard accelerators will still work.
+Default: false.
+
+### casciian.hideStatusBar
+
+Used by casciian.TApplication.  If true, do not display the status bar on
+the bottom row.  Status bar keyboard accelerators will still work.
+Default: false.
+
+### casciian.hideMouseWhenTyping
+
+Used by casciian.TApplication.  If true, suppress the text-based mouse
+pointer after a user presses a key.  Mouse motion will restore the
+pointer.  Default: false.
+
+### casciian.textMouse
+
+Used by casciian.TApplication.  If true, display a text-based mouse
+pointer, otherwise do not.  Default: true.
+
+### casciian.menuIcons
+
+Used by casciian.TApplication.  If true, show icons at the left of menu
+labels if defined. Icons are usually emoticons.  Default: false.
+
+### casciian.menuIconsOffset
+
+Used by casciian.TApplication.  Number of spaces to move the label to
+the right to accommodate icons when casciian.menuIcons is enabled.
+Valid range: 0-5 (values outside this range will be clamped).
+Default: 3.
+
+### casciian.useJline
+
+Used by casciian.backend.ECMA48Terminal.  On non-Windows platforms, when
+this property is true, use the JLine library for raw/cooked mode instead
+of relying on stty commands.
+
+On Windows, JLine is always used for proper Unicode support (for example,
+when the terminal streams are managed by JLine), regardless of the value
+of this property. In other words, this property only has an effect on
+non-Windows systems.
+
+Default: false (use stty commands on Unix-like systems; always use JLine
+on Windows).
+
+### casciian.useTerminalPalette
+
+Used by casciian.backend.ECMA48Terminal.  When set to true, Casciian will
+use the terminal's native palette instead of CGA colors.  Default: false.
+
+## Visual Effects and Rendering
+
+### casciian.animations
 
 Used by casciian.TApplication.  If true, allow high-speed animations in
 Casciian widgets that support it (currently TButton, TCheckBox, TField,
@@ -81,98 +187,173 @@ and TRadioButton), and window open/close effects.  Note that most
 animations require 24-bit RGB ("truecolor") support from the terminal.
 Default: true.
 
-casciian.blinkMillis
---------------------
-
-Used by casciian.backend.ECMA48Terminal.  The number of millis to wait
-before switching the blink from visible to invisible.  If 0 or
-negative, blinking is disabled.  Default: 500.
-
-casciian.blinkDimPercent
-------------------------
-
-Used by casciian.backend.ECMA48Terminal.  The percent of "dimming" to
-do when blinking text is invisible.  0 means no blinking; 100 means
-the foreground color matches the background color (like CGA/EGA/VGA
-hardware).  Values less than 100 requires 24-bit RGB ("truecolor")
-support from the terminal to look correct.  Default: 80.
-
-casciian.textMouse
-------------------
-
-Used by casciian.TApplication.  If true, display a text-based mouse
-pointer, otherwise do not.  Default: true.
-
-casciian.hideMouseWhenTyping
-----------------------------
-
-Used by casciian.TApplication.  If true, suppress the text-based mouse
-pointer after a user presses a key.  Mouse motion will restore the
-pointer.  Default: false.
-
-casciian.hideMenuBar
---------------------
-
-Used by casciian.TApplication.  If true, do not display the pull-down
-menu on the top row.  Menu keyboard accelerators will still work.
-Default: false.
-
-casciian.hideStatusBar
-----------------------
-
-Used by casciian.TApplication.  If true, do not display the status bar on
-the bottom row.  Status bar keyboard accelerators will still work.
-Default: false.
-
-casciian.textBlink
-------------------
-
-Used by casciian.backend.ECMA48Terminal.  If on, blinking text may
-blink.  If off, blinking text will always be visible without actually
-blinking.  Default: on.
-
-casciian.translucence
----------------------
+### casciian.translucence
 
 Used by casciian.TApplication.  If true, alpha-blend windows during
 drawing to achieve a glass-like translucence effect.  Note that this
 requires 24-bit RGB ("truecolor") support from the terminal.  Default:
 true.
 
-casciian.TEditor.hideMouseWhenTyping
-------------------------------------
+### casciian.shadowOpacity
 
-Used by casciian.TEditorWindow.  If true, suppress the text-based mouse
-pointer after a user presses a key within a text editor window.  Mouse
-motion will restore the pointer.  Default: true.
+Used by casciian.TApplication.  The opacity percentage (0-100) of window
+shadows.  A value of 0 means no shadow, and 100 means fully black shadow
+even when translucence is false. Set to 0 to disable shadows completely.
+Valid range: 0-100 (values outside this range will be clamped).
+Default: 60.
 
-casciian.TEditor.margin
------------------------
+### casciian.textBlink
 
-Used by casciian.TEditorWindow.  If a positive integer, highlight the
-column in the text editor window.  Default: 0.
+Used by casciian.backend.ECMA48Terminal.  If true, blinking text may
+blink.  If false, blinking text will always be visible without actually
+blinking.  Default: true.
 
-casciian.TEditor.autoWrap
--------------------------
+### casciian.blinkMillis
 
-Used by casciian.TEditorWindow.  If true, automatically wrap the text to
-fit inside the margin.  Default: false.
+Used by casciian.backend.ECMA48Terminal.  The number of milliseconds to
+wait before switching the blink from visible to invisible.  If 0,
+blinking is disabled.
+Valid range: 0-500 (values outside this range will be clamped).
+Default: 500.
 
-casciian.TTerminal.closeOnExit
-------------------------------
+### casciian.blinkDimPercent
+
+Used by casciian.backend.ECMA48Terminal.  The percent of "dimming" to
+do when blinking text is invisible.  0 means no blinking; 100 means
+the foreground color matches the background color (like CGA/EGA/VGA
+hardware).  Values less than 100 require 24-bit RGB ("truecolor")
+support from the terminal to look correct.
+Valid range: 0-100 (values outside this range will be clamped).
+Default: 80.
+
+### casciian.disablePreTransform
+
+Used by casciian.backend rendering pipeline.  When set to true, blocks
+pre-transform cell effects such as gradients.  Default: false.
+
+### casciian.disablePostTransform
+
+Used by casciian.backend rendering pipeline.  When set to true, blocks
+post-transform cell effects such as mouse cursor glow.  Default: false.
+
+### casciian.effect.windowOpen
+
+Used by casciian.TApplication.  An optional animation shown when opening
+new windows.  Default: none.
+
+Value can be one of the following:
+
+| Value     | Description                                          |
+|-----------|------------------------------------------------------|
+| none      | No animation                                         |
+| fade      | Fade the window by changing its opacity              |
+| burn      | Cover the window area with a plasma fire-type effect |
+| wipeUp    | Sweep the window contents from bottom-to-top         |
+| wipeDown  | Sweep the window contents from top-to-bottom         |
+| wipeLeft  | Sweep the window contents from right-to-left         |
+| wipeRight | Sweep the window contents from left-to-right         |
+
+### casciian.effect.windowClose
+
+Used by casciian.TApplication.  An optional animation shown when a window
+is closed.  See casciian.effect.windowOpen for the available values.
+Default: none.
+
+## ECMA48 Terminal Backend
+
+### Color Palette (casciian.ECMA48.color0 through color15)
+
+Used by casciian.backend.ECMA48Terminal.  These properties define the
+16-color palette used for terminal display.  Colors 0-7 are the standard
+colors (black, red, green, yellow, blue, magenta, cyan, white), while
+colors 8-15 are their bold/bright variants.  All values are specified in
+hexadecimal RGB format (e.g., #000000 for black).
+
+### casciian.ECMA48.modifyOtherKeys
+
+Used by casciian.backend.ECMA48Terminal.  If true, enable the
+"modifyOtherKeys" feature of Xterm to detect things like Ctrl-Enter,
+Ctrl-Tab, Ctrl-Shift-A, and so on.  Default: false.
+
+### casciian.ECMA48.rgbColor
+
+Used by casciian.backend.ECMA48Terminal.  If true, emit T.416-style RGB
+colors for normal system colors.  This is expensive in bandwidth, and
+potentially terrible looking for non-xterms.  Default: false.
+
+### casciian.ECMA48.textBlink
+
+Used by casciian.backend.ECMA48Terminal.  Controls whether text specified
+with the blinking attribute will never actually blink, be simulated
+without sending the blink attribute to the host terminal, or allow the
+blink attribute to be sent to the host terminal.  (Overridden by
+casciian.textBlink.)
+
+Value can be one of the following:
+
+| Value | Description                                                        |
+|-------|--------------------------------------------------------------------|
+| off   | Do not blink text at all                                           |
+| soft  | Simulate blinking without sending blink attribute to host terminal |
+| hard  | Send blink attribute to host terminal                              |
+| auto  | Choose soft or hard based on terminal identification               |
+
+Default: auto.
+
+## Terminal Window (TTerminal)
+
+### casciian.TTerminal.shell
+
+Used by casciian.TTerminalWindow.  If set, use this value to spawn the
+shell.  If not set, the following commands are used based on the value
+of the os.name system property:
+
+| os.name starts with | Command used for terminal shell |
+|---------------------|---------------------------------|
+| Windows             | cmd.exe                         |
+| Mac                 | script -q -F /dev/null          |
+| Anything else       | script -fqe /dev/null           |
+
+Default: "" (empty, use automatic selection)
+
+### casciian.TTerminal.TERM
+
+Used by casciian.TTerminalWindow.  The value to use for the TERM
+environment variable.  Default: xterm-direct.
+
+### casciian.TTerminal.closeOnExit
 
 Used by casciian.TTerminalWindow.  If true, close the window when the
 spawned shell exits.  Default: false.
 
-casciian.TTerminal.hideMouseWhenTyping
---------------------------------------
+### casciian.TTerminal.hideMouseWhenTyping
 
 Used by casciian.TTerminalWindow.  If true, suppress the text-based mouse
 pointer after a user presses a key within a terminal window.  Mouse
 motion will restore the pointer.  Default: true.
 
-casciian.TTerminal.ptypipe
---------------------------
+### casciian.TTerminal.opacity
+
+Used by casciian.TTerminalWindow.  The opacity to set for new terminal
+windows.  A value of 0 will make the window entirely invisible; a
+value of 100 will be fully opaque (no alpha-blending the area
+underneath it).
+Valid range: 10-100 (values outside this range will be clamped).
+Default: 95.
+
+### casciian.TTerminal.scrollbackMax
+
+Used by casciian.TTerminalWindow.  The number of lines in the scrollback
+(offscreen) buffer.  If 0, scrollback is unlimited.  Default: 2000.
+
+### casciian.TTerminal.cmdHack
+
+Used by casciian.TTerminalWindow.  If true, append a line feed (Ctrl-J,
+hex 0x0a) after every enter/return keystroke (carriage return, Ctrl-M,
+hex 0x0d).  This is needed for cmd.exe, but might not be for other
+shells.  Default: true.
+
+### casciian.TTerminal.ptypipe
 
 Used by casciian.TTerminalWindow.  If 'true', or if 'auto' and 'ptypipe'
 is on the PATH, then spawn shell using the 'ptypipe' utility rather
@@ -184,8 +365,7 @@ When casciian.TTerminal.ptypipe is true, and casciian.TTerminal.shell is not
 set, then the command used for the terminal shell is
 `ptypipe /bin/bash --login`
 
-casciian.TTerminal.setsid
--------------------------
+### casciian.TTerminal.setsid
 
 Used by casciian.TTerminalWindow.  If true, and os.name does not start
 with "Windows" or "Mac", spawn shell using the 'setsid' utility to run
@@ -196,115 +376,27 @@ When casciian.TTerminal.setsid is true, and casciian.TTerminal.shell is not
 set, and os.name does not start with "Windows" or "Mac", then the
 command used for the terminal shell is `setsid script -fqe /dev/null`
 
-casciian.TTerminal.shell
-------------------------
+## Text Editor (TEditor)
 
-Used by casciian.TTerminalWindow.  If set, use this value to spawn the
-shell.  If not set, the following commands are used based on the value
-of the os.name system property:
+### casciian.TEditor.autoWrap
 
-| os.name starts with | Command used for terminal shell |
-| ------------------- | ------------------------------- |
-| Windows             | cmd.exe                         |
-| Mac                 | script -q -F /dev/null          |
-| Anything else       | script -fqe /dev/null           |
+Used by casciian.TEditorWindow.  If true, automatically wrap the text to
+fit inside the margin.  Default: false.
 
-casciian.TTerminal.cmdHack
---------------------------
+### casciian.TEditor.hideMouseWhenTyping
 
-Used by casciian.TTerminalWindow.  If true, append a line feed (Ctrl-J,
-hex 0x0a) after every enter/return keystroke (carriage return, Ctrl-M,
-hex 0x0d).  This is needed for cmd.exe, but might not be for other
-shells.  Default: true.
+Used by casciian.TEditorWindow.  If true, suppress the text-based mouse
+pointer after a user presses a key within a text editor window.  Mouse
+motion will restore the pointer.  Default: true.
 
-casciian.TTerminal.scrollbackMax
---------------------------------
+### casciian.TEditor.margin
 
-Used by casciian.TTerminalWindow.  The number of lines in the scrollback
-(offscreen) buffer.  If 0, scrollback is unlimited.  Default: 2000.
+Used by casciian.TEditorWindow.  If a positive integer, highlight the
+column in the text editor window.  Default: 0.
 
-casciian.TTerminal.TERM
------------------------
+## Window Styles (TWindow)
 
-Used by casciian.TTerminalWindow.  The value to use for the TERM
-environment variable.  Default: xterm-direct.
-
-casciian.ECMA48.modifyOtherKeys
--------------------------------
-
-Used by casciian.backend.ECMA48Terminal.  If true, enable the
-"modifyOtherKeys" feature of Xterm to detect things like Ctrl-Enter,
-Ctrl-Tab, Ctrl-Shift-A, and so on.  Default: false.
-
-casciian.ECMA48.rgbColor
-------------------------
-
-Used by casciian.backend.ECMA48Terminal.  If true, emit T.416-style RGB
-colors for normal system colors.  This is expensive in bandwidth, and
-potentially terrible looking for non-xterms.  Default: false.
-
-casciian.ECMA48.textBlink
--------------------------
-
-Used by casciian.backend.ECMA48Terminal.  Controls whether text specified
-with the blinking attribute will never actually blink, be simulated
-without sending the blink attribute to the host terminal, or allow the
-blink attribute to be sent to the host terminal.  (Overridden by
-casciian.textBlink.)
-
-Value can be one of the following:
-
-| Value | Description                                                        |
-| ----- | ------------------------------------------------------------------ |
-| off   | Do not blink text at all                                           |
-| soft  | Simulate blinking without sending blink attribute to host terminal |
-| hard  | Send blink attribute to host terminal                              |
-| auto  | Choose soft or hard based on terminal identification               |
-
-Default: auto.
-
-casciian.cjkFont.filename
--------------------------
-
-Used by casciian.backend.GlyphMaker.  Filename containing the font to use
-for CJK.  Filename must be on the classpath.  Default:
-NotoSansMonoCJKtc-Regular.otf
-
-Note that if the font is not found, NO ERROR IS REPORTED.
-
-casciian.emojiFont.filename
----------------------------
-
-Used by casciian.backend.GlyphMaker.  Filename containing the font to use
-for emojis.  Filename must be on the classpath.  Default:
-OpenSansEmoji.ttf
-
-Note that if the font is not found, NO ERROR IS REPORTED.
-
-casciian.fallbackFont.filename
-------------------------------
-
-Used by casciian.backend.GlyphMaker.  Filename containing the font to use
-as a last resort when no other font has the codepoint.  Filename must
-be on the classpath.  Default: ""
-
-Note that if the font is not found, NO ERROR IS REPORTED.
-
-casciian.TButton.style
-----------------------
-
-Used by casciian.TButton.  The style to draw the button ends and shadow.
-Default: square.
-
-Value can be one of the following:
-
-| Value      | Description                       |
-| ---------- | --------------------------------- |
-| square     | Square edges                      |
-
-
-casciian.TWindow.borderStyleForeground
---------------------------------------
+### casciian.TWindow.borderStyleForeground
 
 Used by casciian.TWindow.  The glyphs to be used for the window border
 and corners when it is the foreground window, not modal or being
@@ -312,131 +404,96 @@ moved/resized.  Default: double.
 
 Value can be one of the following:
 
-| Value   | Description                            |
-| ------- | -------------------------------------- |
-| default | Default for widget                     |
-| none    | No border                              |
-| single  | Single-line border with sharp corners  |
-| double  | Double-line border with sharp corners  |
+| Value          | Description                                                                         |
+|----------------|-------------------------------------------------------------------------------------|
+| default        | Default for widget                                                                  |
+| none           | No border                                                                           |
+| single         | Single-line border with sharp corners                                               |
+| double         | Double-line border with sharp corners                                               |
 | singleVdoubleH | Single-line border on the vertical sections, double-line on the horizontal sections |
 | singleHdoubleV | Double-line border on the vertical sections, single-line on the horizontal sections |
-| round   | Single-line border with rounded corners |
+| round          | Single-line border with rounded corners                                             |
 
-casciian.TWindow.borderStyleModal
----------------------------------
-
-Used by casciian.TWindow.  The glyphs to be used for the window border
-and corners when it is a foreground model window.  See
-casciian.TWindow.borderStyleForeground for the available values.
-Default: double.
-
-casciian.TWindow.borderStyleMoving
-----------------------------------
-
-Used by casciian.TWindow.  The glyphs to be used for the window border
-and corners when it is being moved/resized.  See
-casciian.TWindow.borderStyleForeground for the available values.
-Default: single.
-
-casciian.TWindow.borderStyleInactive
-------------------------------------
+### casciian.TWindow.borderStyleInactive
 
 Used by casciian.TWindow.  The glyphs to be used for the window border
 and corners when it is not the foreground window.  See
 casciian.TWindow.borderStyleForeground for the available values.
 Default: single.
 
-casciian.TMenu.borderStyle
---------------------------
+### casciian.TWindow.borderStyleModal
+
+Used by casciian.TWindow.  The glyphs to be used for the window border
+and corners when it is a foreground modal window.  See
+casciian.TWindow.borderStyleForeground for the available values.
+Default: double.
+
+### casciian.TWindow.borderStyleMoving
+
+Used by casciian.TWindow.  The glyphs to be used for the window border
+and corners when it is being moved/resized.  See
+casciian.TWindow.borderStyleForeground for the available values.
+Default: single.
+
+### casciian.TWindow.opacity
+
+Used by casciian.TWindow.  The opacity to set for new windows, in
+general.  A value of 0 will make the window entirely invisible; a
+value of 100 will be fully opaque (no alpha-blending the area
+underneath it).
+Valid range: 10-100 (values outside this range will be clamped).
+Default: 95.
+
+## Widget Styles
+
+### casciian.TButton.style
+
+Used by casciian.TButton.  The style to draw the button ends and shadow.
+Default: square.
+
+Value can be one of the following:
+
+| Value  | Description  |
+|--------|--------------|
+| square | Square edges |
+
+### casciian.TMenu.borderStyle
 
 Used by casciian.TMenu.  The glyphs to be used for a menu window border
 and corners.  See casciian.TWindow.borderStyleForeground for the
 available values.  Default: single.
 
-casciian.TEditColorTheme.borderStyle
-------------------------------------
+### casciian.TMenu.opacity
 
-Used by casciian.TEditColorThemeWindow.  The glyphs to be used for the
-color theme editor window border and corners.  See
-casciian.TWindow.borderStyleForeground for the available values.
-Default: double.
+Used by casciian.TMenu.  The opacity to set for menus.  A value of 0 will
+make the menu entirely invisible; a value of 100 will be fully opaque
+(no alpha-blending the area underneath it).
+Valid range: 10-100 (values outside this range will be clamped).
+Default: 95.
 
-casciian.TEditColorTheme.options.borderStyle
---------------------------------------------
-
-Used by casciian.TEditColorThemeWindow.  The glyphs to be used for the
-color theme editor interior boxes border and corners.  See
-casciian.TWindow.borderStyleForeground for the available values.
-Default: single.
-
-casciian.TPanel.borderStyle
----------------------------
+### casciian.TPanel.borderStyle
 
 Used by casciian.TPanel.  The glyphs to be used for a drawn border and
 corners.  See casciian.TWindow.borderStyleForeground for the available
 values.  Default: none.
 
-casciian.TRadioGroup.borderStyle
---------------------------------
+### casciian.TRadioGroup.borderStyle
 
 Used by casciian.TRadioGroup.  The glyphs to be used for the box border
 and corners around the radio button options.  See
 casciian.TWindow.borderStyleForeground for the available values.
 Default: singleVdoubleH.
 
-casciian.translucence
----------------------
+### casciian.TEditColorTheme.borderStyle
 
-Used by casciian.TApplication.  If true, alpha-blend windows during
-drawing to achieve a glass-like translucence effect.  Note that this
-requires 24-bit RGB ("truecolor") support from the terminal.  Default:
-true.
+Used by casciian.TEditColorThemeWindow.  The glyphs to be used for the
+color theme editor window border and corners.  See
+casciian.TWindow.borderStyleForeground for the available values.
+Default: double.
 
-casciian.TWindow.opacity
-------------------------
+### casciian.TEditColorTheme.options.borderStyle
 
-Used by casciian.TWindow.  The opacity to set for new windows, in
-general.  A value of 0 will make the window entirely invisible; a
-value of 100 will be fully opaque (no alpha-blending the area
-underneath it).  Default: 75.
-
-casciian.TTerminal.opacity
---------------------------
-
-Used by casciian.TTerminalWindow.  The opacity to set for new terminal
-windows.  A value of 0 will make the window entirely invisible; a
-value of 100 will be fully opaque (no alpha-blending the area
-underneath it).  Default: 85.
-
-casciian.TMenu.opacity
-----------------------
-
-Used by casciian.TMenu.  The opacity to set for menus.  A value of 0 will
-make the menu entirely invisible; a value of 100 will be fully opaque
-(no alpha-blending the area underneath it).  Default: 85.
-
-
-casciian.effect.windowOpen
---------------------------
-
-Used by TApplication.  An optional animation shown when opening new
-windows.  Default: none.
-
-Value can be one of the following:
-
-| Value     | Description                                          |
-| --------- | ---------------------------------------------------- |
-| none      | No animation                                         |
-| fade      | Fade the window by changing its opacity              |
-| burn      | Cover the window area with a plasma fire-type effect |
-| wipeUp    | Sweep the window contents from bottom-to-top         |
-| wipeDown  | Sweep the window contents from top-to-bottom         |
-| wipeLeft  | Sweep the window contents from right-to-left         |
-| wipeRight | Sweep the window contents from left-to-right         |
-
-casciian.effect.windowClose
----------------------------
-
-Used by TApplication.  An optional animation shown when a window is
-closed.  See casciian.effect.windowOpen for the available values.
-Default: none.
+Used by casciian.TEditColorThemeWindow.  The glyphs to be used for the
+color theme editor interior boxes border and corners.  See
+casciian.TWindow.borderStyleForeground for the available values.
+Default: single.
