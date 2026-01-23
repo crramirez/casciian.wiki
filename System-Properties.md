@@ -75,7 +75,7 @@ This document outlines the system properties that can be set to customize Cascii
 | Property                                                                        | Default      | Description                                                    |
 |---------------------------------------------------------------------------------|--------------|----------------------------------------------------------------|
 | [casciian.TTerminal.shell](#casciiantterminalshell)                             |              | Command to use for the terminal shell                          |
-| [casciian.TTerminal.TERM](#casciiantterminalterm)                               | xterm-direct | TERM environment variable value                                |
+| [casciian.TTerminal.TERM](#casciiantterminalterm)                               | host TERM env variable or xterm-256color | TERM environment variable value                                |
 | [casciian.TTerminal.closeOnExit](#casciiantterminalcloseonexit)                 | false        | Close the terminal window when the shell exits                 |
 | [casciian.TTerminal.hideMouseWhenTyping](#casciiantterminalhidemousewhentyping) | true         | Hide mouse on keystroke in terminal windows                    |
 | [casciian.TTerminal.opacity](#casciiantterminalopacity)                         | 95           | Terminal window opacity (10 - 100)                             |
