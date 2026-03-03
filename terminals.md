@@ -29,10 +29,11 @@ tested against Casciian:
 | st-sx               | X11                | yes         | yes          | yes     |
 | xterm.js(8)         | Web                | yes         | yes          | yes     |
 | Windows Terminal(6) | Windows            | yes         | yes          | yes     |
-| alacritty(3b)       | X11                | yes         | yes          | yes     |
+| alacritty           | X11                | yes         | yes          | no      |
 | Windows Console     | Windows            | yes         | yes          | no      |
 | mintty              | Windows            | yes         | yes          | no(9)   |
 | ghostty             | X11                | yes         | yes          | no      |
+| warp                | Wayland            | yes         | yes          | no      |
 | gnome-terminal      | X11, Wayland       | yes         | yes          | no      |
 | terminator          | X11, Wayland       | yes         | yes          | no      |
 | iTerm2              | Mac                | yes         | yes          | no(5)   |
