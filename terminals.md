@@ -24,14 +24,14 @@ tested against Casciian:
 | wezterm             | X11, Windows, Mac  | yes         | yes          | yes     |
 | foot                | Wayland            | yes         | yes          | yes     |
 | contour             | X11                | yes         | yes          | yes     |
-| mintty              | Windows            | yes         | yes          | no      |
 | mlterm              | X11                | yes         | yes          | yes     |
 | RLogin              | Windows            | yes         | yes          | yes     |
 | st-sx               | X11                | yes         | yes          | yes     |
 | xterm.js(8)         | Web                | yes         | yes          | yes     |
 | Windows Terminal(6) | Windows            | yes         | yes          | yes     |
-| Windows Console     | Windows            | yes         | yes          | no      |
 | alacritty(3b)       | X11                | yes         | yes          | yes     |
+| Windows Console     | Windows            | yes         | yes          | no      |
+| mintty              | Windows            | yes         | yes          | no(9)   |
 | ghostty             | X11                | yes         | yes          | no      |
 | gnome-terminal      | X11, Wayland       | yes         | yes          | no      |
 | terminator          | X11, Wayland       | yes         | yes          | no      |
@@ -44,13 +44,13 @@ tested against Casciian:
 | rxvt-unicode        | X11                | yes         | yes          | no(2)   |
 | xfce4-terminal      | X11                | yes         | yes          | no      |
 | zutty               | X11                | yes         | yes          | no      |
-| DomTerm             | Web                | yes         | no           | no(11)  |
-| darktile            | X11                | yes         | no           | no(5)   |
-| yakuake             | X11                | yes         | no           | no      |
+| yakuake             | X11                | yes         | yes          | no(11)  |
 | screen              | CLI                | yes(1)      | yes(1)       | no(2)   |
 | tmux                | CLI                | yes(1)      | yes(1)       | no      |
 | zellij              | CLI                | yes         | yes          | no(10)  |
 | qodem(3)            | CLI, Linux console | yes         | yes(4)       | no      |
+| DomTerm             | Web                | yes         | no           | no(11)  |
+| darktile            | X11                | yes         | no           | no(5)   |
 | qodem-x11           | X11                | yes         | no           | no      |
 | yaft                | Linux console (FB) | no          | no           | yes     |
 | Linux               | Linux console      | no          | no           | no(2)   |
@@ -73,6 +73,8 @@ tested against Casciian:
 7 - Run xterm with: `xterm -xrm "XTerm*decTerminalID: vt340" -xrm "XTerm*allowWindowOps: true"`
 
 8 - Using jerch's xterm-addon-image.
+
+9 - Terminal has sixel support, but doesn't announce it.
 
 10 - zellij supports sixel, but Casciian's output can overwhelm it,
 resulting in it becoming unresponsive to user input.
