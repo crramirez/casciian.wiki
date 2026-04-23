@@ -113,7 +113,7 @@ This document outlines the system properties that can be set to customize Cascii
 | [casciian.TRadioGroup.borderStyle](#casciiantradiogroupborderstyle)                        | singleVdoubleH | Radio group border style        |
 | [casciian.TEditColorTheme.borderStyle](#casciianteditcolorthemeborderstyle)                | double         | Color theme window border style |
 | [casciian.TEditColorTheme.options.borderStyle](#casciianteditcolorthemeoptionsborderstyle) | single         | Interior boxes border style     |
-
+| [casciian.controls.padding](#casciiancontrolspadding)                                      | none           | extra left/right padding of controls (single, none) |
 ---
 
 # Detailed Property Descriptions
@@ -494,3 +494,20 @@ Used by casciian.TEditColorThemeWindow.  The glyphs to be used for the
 color theme editor interior boxes border and corners.  See
 casciian.TWindow.borderStyleForeground for the available values.
 Default: single.
+
+### casciian.controls.padding
+
+Named style that controls the extra left/right padding of text and selection controls.
+    Supported values:
+      * `single` &mdash; reserves one blank cell on the left and right of
+        `TField`, `TPasswordField`, `TCheckBox`, `TRadioButton`, `TList`
+        (and subclasses such as `TDirectoryList`), and `TTreeView`,
+        matching the Turbo Vision visual style.
+      * `none` &mdash; renders controls without the extra padding (classic
+        Casciian look).
+    Like the border styles and `casciian.TButton.style`, this property can
+    be changed at runtime from the Desktop Styles dialog under the
+    "Controls Padding" selector.  Push buttons (`TButton`), `TEditor`,
+    `TLabel`, `TText`, `TCalendar`, scrollbars, and `TProgressBar` are
+    intentionally excluded and never receive this padding.
+Default: none
