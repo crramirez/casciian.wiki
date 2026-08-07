@@ -1,7 +1,7 @@
 Demo Application
 ================
 
-The official demos are located in the `demo` package.  Screenshots from parts of the demos are [over here.](https://casciian.sourceforge.io/screenshots.html)  This document outlines what each demo demonstrates.
+The official demos are located in the `demo` package. This document outlines what each demo demonstrates.
 
 Demo1 - Comprehensive Widget Showcase
 --------------------------------------
@@ -23,9 +23,15 @@ Demo1 is the primary demonstration of Casciian's capabilities and serves as the 
 
 **Usage:**
 ```bash
-java -jar casciian-full.jar
+java -jar casciian-demo.jar
 # or with default settings (no enhanced visuals):
-java -jar casciian-full.jar --defaults
+java -jar casciian-demo.jar --defaults
+```
+
+On Windows, you may need:
+
+```bash
+java --enable-native-access=ALL-UNNAMED -jar casciian-demo.jar
 ```
 
 Demo2 - Telnet Server
@@ -41,7 +47,7 @@ Demo2 demonstrates Casciian's network capabilities by serving the UI over TCP.
 
 **Usage:**
 ```bash
-java -cp casciian-full.jar demo.Demo2 [port]
+java -cp casciian-demo.jar demo.Demo2 [port]
 # Connect with: telnet localhost [port]
 ```
 
@@ -98,6 +104,6 @@ Demo8 demonstrates advanced multi-user capabilities.
 
 **Usage:**
 ```bash
-java -cp casciian-full.jar demo.Demo8 [port]
+java -cp casciian-demo.jar demo.Demo8 [port]
 # Multiple users can connect simultaneously via telnet
 ```

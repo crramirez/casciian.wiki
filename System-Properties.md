@@ -299,6 +299,11 @@ Default: auto.
 
 ## Terminal Window (TTerminal)
 
+These properties apply to terminal-window widgets (`TTerminal` / `TTerminalWindow`).
+If you are using Casciian releases where terminal support is distributed as
+the optional `casciian-terminal-component` artifact, include that dependency
+to use these settings.
+
 ### casciian.TTerminal.shell
 
 Used by casciian.TTerminalWindow.  If set, use this value to spawn the

@@ -32,10 +32,16 @@ Download the latest release from the project repository and add it to your class
 
 ### Quick Start
 
-See the [Hello World](hello-world) example for a minimal working application, or run the demo to see all features:
+See the [Hello World](hello-world) example for a minimal working application, or run the demo to see stock widgets and effects:
 
 ```bash
-java -jar casciian-full.jar
+java -jar casciian-demo.jar
+```
+
+On Windows, you may need native access enabled:
+
+```bash
+java --enable-native-access=ALL-UNNAMED -jar casciian-demo.jar
 ```
 
 
@@ -46,6 +52,9 @@ Documentation
 * Writing Casciian applications:
   - Casciian's [high-level design.](high-level-design)
   - Casciian [java.lang.System properties.](System-Properties)
+  - Optional modules:
+    - `casciian-java-desktop` for `java.desktop` / ImageIO-based image decoding.
+    - `casciian-terminal-component` for embedded shell terminals (`TTerminalWindow`).
 * Xterm backend:
   - [Supported terminals.](terminals)
   - [Other Casciian-specific escape sequences.](casciian-sequences)
@@ -97,8 +106,7 @@ Widget Gallery
 * [TTerminal](widget-tterminalwidget)
 * [TTerminalWindow](widget-tterminalwindow)
 * [TText](widget-ttext)
-* [TTextPicture](widget-ttextpicture)
-* [TTextPictureWindow](widget-ttextpicturewindow)
+* [TTextAnsi](widget-ttextansi)
 * [TTreeView](widget-ttreeview)
 * [TVScroller](widget-tvscroller)
 * [TWindow](widget-twindow)
