@@ -19,7 +19,7 @@ This document outlines the system properties that can be set to customize Cascii
 | [casciian.hideMenuBar](#casciianhidemenubar)                 | false   | Hide the pull-down menu                                                                          |
 | [casciian.hideStatusBar](#casciianhidestatusbar)             | false   | Hide the status bar                                                                              |
 | [casciian.hideMouseWhenTyping](#casciianhidemousewhentyping) | false   | Hide mouse on keystroke everywhere                                                               |
-| [casciian.textMouse](#casciiantextmouse)                     | true    | Show text mouse pointer                                                                          |
+| [casciian.textMouse](#casciiantextmouse)                     | false   | Show text mouse pointer                                                                          |
 | [casciian.menuIcons](#casciianmenuicons)                     | false   | Show icons at the left of the label if it was defined. It is usually an emoticon                 |
 | [casciian.menuIconsOffset](#casciianmenuiconsoffset)         | 3       | Spaces to move the label to the right to accommodate the icons                                   |
 | [casciian.useJline](#casciianusejline)                       | false   | Use the JLine library for raw/cooked mode instead of relying on stty commands (non-Windows only) |
@@ -29,8 +29,8 @@ This document outlines the system properties that can be set to customize Cascii
 
 | Property                                                       | Default | Description                                                                                        |
 |----------------------------------------------------------------|---------|----------------------------------------------------------------------------------------------------|
-| [casciian.animations](#casciiananimations)                     | true    | Enable high-speed animations in widgets and window open/close effects                              |
-| [casciian.translucence](#casciiantranslucence)                 | true    | Alpha-blend windows during drawing to achieve glass-like translucence effect (requires 24-bit RGB) |
+| [casciian.animations](#casciiananimations)                     | false   | Enable high-speed animations in widgets and window open/close effects                              |
+| [casciian.translucence](#casciiantranslucence)                 | false   | Alpha-blend windows during drawing to achieve glass-like translucence effect (requires 24-bit RGB) |
 | [casciian.shadowOpacity](#casciianshadowopacity)               | 60      | Shadow opacity percentage (0-100); 0 = no shadow, 100 = fully black shadow                         |
 | [casciian.textBlink](#casciiantextblink)                       | true    | Allow blinking text                                                                                |
 | [casciian.blinkMillis](#casciianblinkmillis)                   | 500     | Blinking interval in milliseconds                                                                  |
@@ -46,28 +46,33 @@ This document outlines the system properties that can be set to customize Cascii
 
 | Property                                                                       | Default | Description                      |
 |--------------------------------------------------------------------------------|---------|----------------------------------|
-| [casciian.ECMA48.color1](#color-palette-casciianecma48color0-through-color15)  | #a80000 | ECMA48: color for red            |
-| [casciian.ECMA48.color2](#color-palette-casciianecma48color0-through-color15)  | #00a800 | ECMA48: color for green          |
-| [casciian.ECMA48.color3](#color-palette-casciianecma48color0-through-color15)  | #a85400 | ECMA48: color for yellow         |
-| [casciian.ECMA48.color4](#color-palette-casciianecma48color0-through-color15)  | #0000a8 | ECMA48: color for blue           |
-| [casciian.ECMA48.color5](#color-palette-casciianecma48color0-through-color15)  | #a800a8 | ECMA48: color for magenta        |
-| [casciian.ECMA48.color6](#color-palette-casciianecma48color0-through-color15)  | #00a8a8 | ECMA48: color for cyan           |
-| [casciian.ECMA48.color7](#color-palette-casciianecma48color0-through-color15)  | #a8a8a8 | ECMA48: color for white          |
-| [casciian.ECMA48.color8](#color-palette-casciianecma48color0-through-color15)  | #545454 | ECMA48: color for black + bold   |
-| [casciian.ECMA48.color9](#color-palette-casciianecma48color0-through-color15)  | #fc5454 | ECMA48: color for red + bold     |
-| [casciian.ECMA48.color10](#color-palette-casciianecma48color0-through-color15) | #54fc54 | ECMA48: color for green + bold   |
-| [casciian.ECMA48.color11](#color-palette-casciianecma48color0-through-color15) | #fcfc54 | ECMA48: color for yellow + bold  |
-| [casciian.ECMA48.color12](#color-palette-casciianecma48color0-through-color15) | #5454fc | ECMA48: color for blue + bold    |
-| [casciian.ECMA48.color13](#color-palette-casciianecma48color0-through-color15) | #fc54fc | ECMA48: color for magenta + bold |
-| [casciian.ECMA48.color14](#color-palette-casciianecma48color0-through-color15) | #54fcfc | ECMA48: color for cyan + bold    |
-| [casciian.ECMA48.color15](#color-palette-casciianecma48color0-through-color15) | #fcfcfc | ECMA48: color for white + bold   |
+| [casciian.ECMA48.color0](#color-palette-casciianecma48color0-through-color15)  | #000000 | ECMA48: color for black          |
+| [casciian.ECMA48.color1](#color-palette-casciianecma48color0-through-color15)  | #aa0000 | ECMA48: color for red            |
+| [casciian.ECMA48.color2](#color-palette-casciianecma48color0-through-color15)  | #00aa00 | ECMA48: color for green          |
+| [casciian.ECMA48.color3](#color-palette-casciianecma48color0-through-color15)  | #aa5500 | ECMA48: color for yellow         |
+| [casciian.ECMA48.color4](#color-palette-casciianecma48color0-through-color15)  | #0000aa | ECMA48: color for blue           |
+| [casciian.ECMA48.color5](#color-palette-casciianecma48color0-through-color15)  | #aa00aa | ECMA48: color for magenta        |
+| [casciian.ECMA48.color6](#color-palette-casciianecma48color0-through-color15)  | #00aaaa | ECMA48: color for cyan           |
+| [casciian.ECMA48.color7](#color-palette-casciianecma48color0-through-color15)  | #aaaaaa | ECMA48: color for white          |
+| [casciian.ECMA48.color8](#color-palette-casciianecma48color0-through-color15)  | #555555 | ECMA48: color for black + bold   |
+| [casciian.ECMA48.color9](#color-palette-casciianecma48color0-through-color15)  | #ff5555 | ECMA48: color for red + bold     |
+| [casciian.ECMA48.color10](#color-palette-casciianecma48color0-through-color15) | #55ff55 | ECMA48: color for green + bold   |
+| [casciian.ECMA48.color11](#color-palette-casciianecma48color0-through-color15) | #ffff55 | ECMA48: color for yellow + bold  |
+| [casciian.ECMA48.color12](#color-palette-casciianecma48color0-through-color15) | #5555ff | ECMA48: color for blue + bold    |
+| [casciian.ECMA48.color13](#color-palette-casciianecma48color0-through-color15) | #ff55ff | ECMA48: color for magenta + bold |
+| [casciian.ECMA48.color14](#color-palette-casciianecma48color0-through-color15) | #55ffff | ECMA48: color for cyan + bold    |
+| [casciian.ECMA48.color15](#color-palette-casciianecma48color0-through-color15) | #ffffff | ECMA48: color for white + bold   |
 
 ### ECMA48 Settings
 
 | Property                                                          | Default | Description                                                  |
 |-------------------------------------------------------------------|---------|--------------------------------------------------------------|
 | [casciian.ECMA48.modifyOtherKeys](#casciianecma48modifyotherkeys) | false   | Enable detection of Ctrl-Enter, Ctrl-Tab, Ctrl-Shift-A, etc. |
+| [casciian.ECMA48.kittyKeyboard](#casciianecma48kittykeyboard)     | true    | Request Kitty keyboard protocol (CSI u) for disambiguated keys |
 | [casciian.ECMA48.rgbColor](#casciianecma48rgbcolor)               | false   | Emit 24-bit RGB for system colors                            |
+| [casciian.ECMA48.paletteColor](#casciianecma48palettecolor)       | false   | Emit 256-color palette sequences for system colors           |
+| [casciian.treatBoldAsBright](#casciiantreatboldasbright)          | false   | Render bold attribute using bright color palette             |
+| [casciian.ECMA48.imageFallbackDisplayMode](#casciianecma48imagefallbackdisplaymode) | halves  | Fallback image mode when sixel/Casciian image protocol is unavailable |
 | [casciian.ECMA48.textBlink](#casciianecma48textblink)             | auto    | Control blinking text behavior (off/soft/hard/auto)          |
 
 ## Terminal Window (TTerminal)
@@ -141,7 +146,7 @@ pointer.  Default: false.
 ### casciian.textMouse
 
 Used by casciian.TApplication.  If true, display a text-based mouse
-pointer, otherwise do not.  Default: true.
+pointer, otherwise do not.  Default: false.
 
 ### casciian.menuIcons
 
@@ -182,14 +187,14 @@ Used by casciian.TApplication.  If true, allow high-speed animations in
 Casciian widgets that support it (currently TButton, TCheckBox, TField,
 and TRadioButton), and window open/close effects.  Note that most
 animations require 24-bit RGB ("truecolor") support from the terminal.
-Default: true.
+Default: false.
 
 ### casciian.translucence
 
 Used by casciian.TApplication.  If true, alpha-blend windows during
 drawing to achieve a glass-like translucence effect.  Note that this
 requires 24-bit RGB ("truecolor") support from the terminal.  Default:
-true.
+false.
 
 ### casciian.shadowOpacity
 
@@ -272,11 +277,45 @@ Used by casciian.backend.ECMA48Terminal.  If true, enable the
 "modifyOtherKeys" feature of Xterm to detect things like Ctrl-Enter,
 Ctrl-Tab, Ctrl-Shift-A, and so on.  Default: false.
 
+### casciian.ECMA48.kittyKeyboard
+
+Used by casciian.backend.ECMA48Terminal.  If true, request the Kitty
+keyboard protocol (CSI u) so key sequences are reported unambiguously
+(for example, Ctrl-I vs Tab).  Terminals that do not support this
+protocol usually ignore the request.  Default: true.
+
 ### casciian.ECMA48.rgbColor
 
 Used by casciian.backend.ECMA48Terminal.  If true, emit T.416-style RGB
 colors for normal system colors.  This is expensive in bandwidth, and
 potentially terrible looking for non-xterms.  Default: false.
+
+### casciian.ECMA48.paletteColor
+
+Used by casciian.backend.ECMA48Terminal.  If true, emit 256-color
+palette sequences (SGR 38;5;n / 48;5;n) for the normal 16 system
+colors instead of plain palette numbers.  Default: false.
+
+### casciian.treatBoldAsBright
+
+Used by casciian.backend.ECMA48Terminal.  If true, render the bold
+attribute using the bright color palette (legacy behavior).  If false,
+emit a real SGR bold and let the terminal decide how to display it.
+Default: false.
+
+### casciian.ECMA48.imageFallbackDisplayMode
+
+Used by casciian.backend.ECMA48Terminal.  Controls fallback rendering
+for images when sixel or Casciian image protocol is unavailable.
+
+Value can be one of the following:
+
+| Value  | Description                           |
+|--------|---------------------------------------|
+| halves | Use upper/lower half-block rendering  |
+| solid  | Use solid block-style fallback        |
+
+Invalid values are treated as `halves`.  Default: halves.
 
 ### casciian.ECMA48.textBlink
 
@@ -321,7 +360,8 @@ Default: "" (empty, use automatic selection)
 ### casciian.TTerminal.TERM
 
 Used by casciian.TTerminalWindow.  The value to use for the TERM
-environment variable.  Default: xterm-direct.
+environment variable.  Default: host TERM environment variable if set,
+otherwise xterm-256color.
 
 ### casciian.TTerminal.closeOnExit
 
